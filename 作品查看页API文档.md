@@ -10,12 +10,9 @@
 #### 参数说明：
 
     |参数           |是否必须|说明
-    |username       |是     |模板名称
-    |author         |是     |作者名称
-    |modelsnumber   |是     |模板编号
+    |templateName   |是     |模板名称
     |blocks         |是     |方块数量
     |volume         |是     |方块体积
-    |words          |是     |留言
 
 #### 返回说明：
 成功时：
@@ -47,7 +44,7 @@
 #### 接口调用请求说明：
 
     HTTP请求方式：POST
-    http://keepwork.com/api/mod/modelshare/models/modelshare/getData
+    http://keepwork.com/api/mod/modelshare/models/modelshare/getOne
 
 #### 参数说明：
 
@@ -86,7 +83,6 @@
 #### 参数说明：
 
     |参数           |是否必须|说明
-    |modelsnumber   |是     |模板编号
     |_id            |是     |数据id
 
 #### 返回说明：
@@ -121,7 +117,6 @@
 #### 参数说明：
 
     |参数           |是否必须|说明
-    |modelsnumber   |是     |模板编号
     |_id            |是     |数据id
 
 #### 返回说明：
