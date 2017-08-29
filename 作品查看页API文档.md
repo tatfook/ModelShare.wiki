@@ -69,6 +69,41 @@
         }
     }
 
+---------
+
+## 列表查找数据库数据api
+
+在keepwork modelshare mod数据库查找列表
+
+#### 接口调用请求说明：
+
+    HTTP请求方式：POST
+    http://keepwork.com/api/mod/modelshare/models/modelshare/getList
+
+#### 参数说明：
+
+    |参数           |是否必须|说明
+    |modelsnumber   |是     |模板编号
+
+#### 返回说明：
+
+成功时：
+
+    {
+       "error": {
+            "message": "success",
+            "id": 0
+        }
+    }
+失败时：
+
+    {
+        "error": {
+            "id": -1
+        }
+    }
+
+
 ----------
 
 ## 修改作品查看页数据api
