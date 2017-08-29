@@ -83,25 +83,82 @@
 #### 参数说明：
 
     |参数           |是否必须|说明
-    |modelsnumber   |是     |模板编号
+    |limit          |是     |当前显示
+    |skip           |是     |跳过多少
 
 #### 返回说明：
 
 成功时：
 
     {
-       "error": {
-            "message": "success",
-            "id": 0
+    "error": {
+        "message": "success",
+        "id": 0
+    },
+    "data": [
+        {
+            "isShare": 1,
+            "templateName": "1234aa",
+            "volume": "321",
+            "modelsnumber": "10000000029",
+            "username": "testv11",
+            "blocks": 12345,
+            "_id": 86
+        },
+        {
+            "isShare": 1,
+            "templateName": "1234aa",
+            "volume": "321",
+            "modelsnumber": "10000000030",
+            "username": "testv11",
+            "blocks": 12345,
+            "_id": 87
+        },
+        {
+            "isShare": 1,
+            "templateName": "1234aa",
+            "volume": "321",
+            "modelsnumber": "10000000031",
+            "username": "testv11",
+            "blocks": 12345,
+            "_id": 88
+        },
+        {
+            "isShare": 1,
+            "templateName": "1234aa",
+            "volume": "321",
+            "modelsnumber": "10000000032",
+            "username": "testv11",
+            "blocks": 12345,
+            "_id": 89
+        },
+        {
+            "isShare": 1,
+            "templateName": "1234aa",
+            "volume": "321",
+            "modelsnumber": "10000000033",
+            "username": "testv11",
+            "blocks": 12345,
+            "_id": 90
+        },
+        {
+            "isShare": 1,
+            "templateName": "1234aa",
+            "volume": "321",
+            "modelsnumber": "10000000034",
+            "username": "testv11",
+            "blocks": 12345,
+            "_id": 91
         }
-    }
+    ]}
 失败时：
 
     {
         "error": {
-            "id": -1
+            "message": "server inner error",
+            "id": 1
         }
-    }
+    }  
 
 
 ----------
@@ -152,7 +209,7 @@
 #### 参数说明：
 
     |参数           |是否必须|说明
-    |_id            |是     |数据id
+    |modelsnumber   |是     |模板编号
 
 #### 返回说明：
 
